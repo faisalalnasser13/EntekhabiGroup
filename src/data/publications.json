@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0002-8362-4761",
-  "fetchedAt": "2026-09-01T11:14:23.102Z",
+  "fetchedAt": "2026-10-01T12:36:09.339Z",
   "limit": 25,
   "publications": [
     {
@@ -20,6 +20,15 @@
       "doi": "10.1016/j.envsci.2026.104349",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7133182823"
+    },
+    {
+      "title": "Comment on egusphere-2026-1594",
+      "authors": "Margulis, Steven A., Hildebrand, Maya, Xu, Xiaolan, Girotto, Manuela, Marshall, Hans-Peter, Shah, Rashmi, Deeb, Elias, Yueh, Simon, Entekhabi, Dara, Lundquist, Jessica",
+      "venue": "",
+      "year": 2026,
+      "doi": "10.5194/egusphere-2026-1594-rc2",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W7212146045"
     },
     {
       "title": "Comment on egusphere-2026-1594",
@@ -96,20 +105,11 @@
     {
       "title": "Interferometric synthetic aperture radar (InSAR) phase data assimilation for Bayesian snow water equivalent estimation",
       "authors": "Steven A. Margulis, Maya Hildebrand, Xiaolan Xu, Manuela Girotto, Hans-Peter Marshall, Rashmi Shah, Elias Deeb, Simon Yueh, Dara Entekhabi, Jessica Lundquist",
-      "venue": "",
+      "venue": "EGUsphere",
       "year": 2026,
       "doi": "10.5194/egusphere-2026-1594",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7160099307"
-    },
-    {
-      "title": "Meteorological to Agricultural Drought Transitions Compounded by Heat Waves in Historical and Future Climates",
-      "authors": "Short Gianotti, Daniel J, Gannon, Meriah J, Entekhabi, Dara",
-      "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
-      "year": 2026,
-      "doi": null,
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W7164981449"
     },
     {
       "title": "Meteorological to Agricultural Drought Transitions Compounded by Heat Waves in Historical and Future Climates",
@@ -132,7 +132,7 @@
     {
       "title": "Opposite-sign influences of canopy structural and physiological dynamics on water–carbon biogeography",
       "authors": "Daniel Short Gianotti, Dara Entekhabi",
-      "venue": "",
+      "venue": "EGUsphere",
       "year": 2026,
       "doi": "10.5194/egusphere-2026-3250",
       "pdf": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3250/egusphere-2026-3250.pdf",
@@ -187,7 +187,7 @@
     {
       "title": "Supplementary material to \"Opposite-sign influences of canopy structural and physiological dynamics on water–carbon biogeography\"",
       "authors": "Daniel Short Gianotti, Dara Entekhabi",
-      "venue": "",
+      "venue": "EGUsphere",
       "year": 2026,
       "doi": "10.5194/egusphere-2026-3250-supplement",
       "pdf": "https://doi.org/10.5194/egusphere-2026-3250-supplement",
