@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0002-8362-4761",
-  "fetchedAt": "2026-10-01T12:36:09.339Z",
+  "fetchedAt": "2026-11-01T12:47:29.254Z",
   "limit": 25,
   "publications": [
     {
@@ -22,22 +22,14 @@
       "openalexId": "https://openalex.org/W7133182823"
     },
     {
-      "title": "Comment on egusphere-2026-1594",
-      "authors": "Margulis, Steven A., Hildebrand, Maya, Xu, Xiaolan, Girotto, Manuela, Marshall, Hans-Peter, Shah, Rashmi, Deeb, Elias, Yueh, Simon, Entekhabi, Dara, Lundquist, Jessica",
-      "venue": "",
+      "title": "Carbon Fixation Pathways Drive Grassland Responses to Soil Moisture and Atmospheric Dryness",
+      "authors": "M. Reza Alizadeh, Daniel Short Gianotti, Jan Adamowski, Alexandra G. Konings, Dara Entekhabi",
+      "venue": "EGUsphere",
       "year": 2026,
-      "doi": "10.5194/egusphere-2026-1594-rc2",
+      "doi": "10.5194/egusphere-2026-5786",
+      "pdf": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5786/egusphere-2026-5786.pdf",
       "source": "openalex",
-      "openalexId": "https://openalex.org/W7212146045"
-    },
-    {
-      "title": "Comment on egusphere-2026-1594",
-      "authors": "Margulis, Steven A., Hildebrand, Maya, Xu, Xiaolan, Girotto, Manuela, Marshall, Hans-Peter, Shah, Rashmi, Deeb, Elias, Yueh, Simon, Entekhabi, Dara, Lundquist, Jessica",
-      "venue": "",
-      "year": 2026,
-      "doi": "10.5194/egusphere-2026-1594-rc1",
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W7163558259"
+      "openalexId": "https://openalex.org/W7223662565"
     },
     {
       "title": "Consistent Soil Moisture and Vegetation Optical Depth From Relatively Calibrated SMOS Brightness Temperatures With SMAP",
@@ -71,15 +63,6 @@
       "authors": "Morgan, Bryn, Entekhabi, Dara",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "year": 2026,
-      "doi": "10.5281/zenodo.21998701",
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W7203720985"
-    },
-    {
-      "title": "Data for \"Plant-stored water supports pre-rain green-up under seasonal water limitation across Africa\"",
-      "authors": "Morgan, Bryn, Entekhabi, Dara",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "year": 2026,
       "doi": "10.5281/zenodo.21998700",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7203725274"
@@ -92,6 +75,16 @@
       "doi": "10.1029/2025ef007652",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7197050426"
+    },
+    {
+      "title": "Global expansion of compound drought–heatwave risk",
+      "authors": "Amitesh Sabut, Ashok Mishra, Ruby Leung, Dara Entekhabi",
+      "venue": "Nature Communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-78045-3",
+      "pdf": "https://www.nature.com/articles/s41467-026-78045-3_reference.pdf",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W7222040239"
     },
     {
       "title": "Integrating Satellite Retrievals, Numerical Models, and Machine Learning for Global Groundwater Recharge Estimation",
@@ -185,6 +178,16 @@
       "openalexId": "https://openalex.org/W7203528459"
     },
     {
+      "title": "Supplementary material to \"Carbon Fixation Pathways Drive Grassland Responses to Soil Moisture and Atmospheric Dryness\"",
+      "authors": "M. Reza Alizadeh, Daniel Short Gianotti, Jan Adamowski, Alexandra G. Konings, Dara Entekhabi",
+      "venue": "EGUsphere",
+      "year": 2026,
+      "doi": "10.5194/egusphere-2026-5786-supplement",
+      "pdf": "https://doi.org/10.5194/egusphere-2026-5786-supplement",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W7223704024"
+    },
+    {
       "title": "Supplementary material to \"Opposite-sign influences of canopy structural and physiological dynamics on water–carbon biogeography\"",
       "authors": "Daniel Short Gianotti, Dara Entekhabi",
       "venue": "EGUsphere",
@@ -204,15 +207,6 @@
       "openalexId": "https://openalex.org/W7135198262"
     },
     {
-      "title": "Vertical coherence dominates decadal land water storage change despite hydroclimatic extremes and groundwater pumping",
-      "authors": "Meng Zhao, Runze Zhang, Geruo A, Dara Entekhabi",
-      "venue": "",
-      "year": 2026,
-      "doi": "10.22541/essoar.15005246/v1",
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W7166224015"
-    },
-    {
       "title": "Vertical Coherence Dominates Decadal Land Water Storage Change Despite Hydroclimatic Extremes and Groundwater Pumping",
       "authors": "Meng Zhao, Runze Zhang, Geruo A, Dara Entekhabi",
       "venue": "Geophysical Research Letters",
@@ -230,6 +224,16 @@
       "pdf": "https://essopenarchive.org/doi/pdf/10.22541/essoar.176296827.76595361/v1",
       "source": "openalex",
       "openalexId": "https://openalex.org/W4416203466"
+    },
+    {
+      "title": "Reply to: Observed warming of cold extremes is not captured with a fixed threshold definition",
+      "authors": "Judah Cohen, Laurie Agel, Mathew Barlow, Dara Entekhabi",
+      "venue": "Communications Earth & Environment",
+      "year": 2025,
+      "doi": "10.1038/s43247-025-02630-5",
+      "pdf": "https://www.nature.com/articles/s43247-025-02630-5.pdf",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W4414947311"
     }
   ]
 }
