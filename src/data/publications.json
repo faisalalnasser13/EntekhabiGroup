@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0002-8362-4761",
-  "fetchedAt": "2026-11-01T12:47:29.254Z",
+  "fetchedAt": "2026-12-02T01:26:58.207Z",
   "limit": 25,
   "publications": [
     {
@@ -43,7 +43,7 @@
     {
       "title": "Control of vegetation and temperature on topsoil water losses",
       "authors": "Martin Johannes Baur, Lucas Vargas Zeppetello, Andrew Friend, Dara Entekhabi",
-      "venue": "",
+      "venue": "EGU General Assembly Conference Abstracts",
       "year": 2026,
       "doi": "10.5194/egusphere-egu26-1088",
       "source": "openalex",
@@ -85,6 +85,15 @@
       "pdf": "https://www.nature.com/articles/s41467-026-78045-3_reference.pdf",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7222040239"
+    },
+    {
+      "title": "Hybrid Dual Channel Algorithm (HDCA): Soil moisture retrieval for dense vegetation considering time-varying first-order scattering from SMAP L-band dual-polarized brightness temperatures",
+      "authors": "Lee, Jaese, Yueh, Simon, Entekhabi, Dara, Colliander, Andreas, Im, Jungho, Park, Chang-Hwan, Kim, Hyunglok",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24359286",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W7237340088"
     },
     {
       "title": "Integrating Satellite Retrievals, Numerical Models, and Machine Learning for Global Groundwater Recharge Estimation",
@@ -169,11 +178,11 @@
       "openalexId": "https://openalex.org/W7166193556"
     },
     {
-      "title": "Soil Moisture Retrieval For Dense Vegetation Considering Time-Varying First-Order Scattering From SMAP L-Band Dual-Polarized Brightness Temperatures",
+      "title": "Soil moisture retrieval for dense vegetation considering time-varying first-order scattering from SMAP L-band dual-polarized brightness temperatures",
       "authors": "Jaese Lee, Simon Yueh, Dara Entekhabi, Andreas Colliander, Jungho Im, Chang-Hwan Park, Hyunglok Kim",
-      "venue": "SSRN Electronic Journal",
+      "venue": "Remote Sensing of Environment",
       "year": 2026,
-      "doi": "10.2139/ssrn.7287481",
+      "doi": "10.1016/j.rse.2026.115787",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7203528459"
     },
@@ -200,7 +209,7 @@
     {
       "title": "Vegetation water content mediates decoupling between leaf-out and rainfall onset in the African dry tropics",
       "authors": "Bryn Morgan, Dara Entekhabi",
-      "venue": "",
+      "venue": "EGU General Assembly Conference Abstracts",
       "year": 2026,
       "doi": "10.5194/egusphere-egu26-14952",
       "source": "openalex",
@@ -214,16 +223,6 @@
       "doi": "10.1029/2026gl122946",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7172381459"
-    },
-    {
-      "title": "Evaluating Fire Indices for Fire Ignition and Spread Risk in the Western United States",
-      "authors": "Bowen Wang, A. Park Williams, Dara Entekhabi, Gavin D Madakumbura, Dennis P. Lettenmaier, Jennifer K. Balch, Stefan R. Rahimi-Esfarjani, Lei Huang, Alex Hall",
-      "venue": "",
-      "year": 2025,
-      "doi": "10.22541/essoar.176296827.76595361/v1",
-      "pdf": "https://essopenarchive.org/doi/pdf/10.22541/essoar.176296827.76595361/v1",
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W4416203466"
     },
     {
       "title": "Reply to: Observed warming of cold extremes is not captured with a fixed threshold definition",
