@@ -1,14 +1,33 @@
 {
   "orcid": "0000-0002-8362-4761",
-  "fetchedAt": "2026-12-02T01:26:58.207Z",
+  "fetchedAt": "2027-01-01T14:37:45.080Z",
   "limit": 25,
   "publications": [
+    {
+      "title": "A compilation of archival hydrological observations for the Caspian Sea basin, 1831–2026",
+      "authors": "Short Gianotti, Daniel, Entekhabi, Dara",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24904078",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W7247582178"
+    },
+    {
+      "title": "A compilation of archival hydrological observations for the Caspian Sea basin, 1831–2026",
+      "authors": "Short Gianotti, Daniel, Entekhabi, Dara",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24942044",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W7247705893"
+    },
     {
       "title": "A Semiempirical Modeling for Soil Moisture Retrieval Using High-Resolution SAR Data",
       "authors": "Xiaolan Xu, Simon Yueh, Huanting Huang, Tianlin Wang, Narendra Das, Dara Entekhabi, Andreas Colliander",
       "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
       "year": 2026,
       "doi": "10.1109/jstars.2026.3682116",
+      "pdf": "https://ieeexplore.ieee.org/ielx8/4609443/11278119/11480684.pdf?arnumber=11480684",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7159819474"
     },
@@ -18,8 +37,18 @@
       "venue": "Environmental Science & Policy",
       "year": 2026,
       "doi": "10.1016/j.envsci.2026.104349",
+      "pdf": "https://dspace.mit.edu/bitstreams/6ea2e5c1-0cd2-47ed-93d8-b7f5427e202d/download",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7133182823"
+    },
+    {
+      "title": "Advancement in SMAP Active Passive Algorithm for High Resolution Soil Moisture",
+      "authors": "Simon Yueh, Xiaolan Xu, Julian Chaubell, Akiko Hayashi, Dara Entekhabi, et. al.",
+      "venue": "JPL Data",
+      "year": 2026,
+      "doi": "10.48577/jpl.1c8dbh",
+      "source": "openalex",
+      "openalexId": "https://openalex.org/W7251131075"
     },
     {
       "title": "Carbon Fixation Pathways Drive Grassland Responses to Soil Moisture and Atmospheric Dryness",
@@ -43,7 +72,7 @@
     {
       "title": "Control of vegetation and temperature on topsoil water losses",
       "authors": "Martin Johannes Baur, Lucas Vargas Zeppetello, Andrew Friend, Dara Entekhabi",
-      "venue": "EGU General Assembly Conference Abstracts",
+      "venue": "EGU General Assembly 2026",
       "year": 2026,
       "doi": "10.5194/egusphere-egu26-1088",
       "source": "openalex",
@@ -70,7 +99,7 @@
     {
       "title": "Evaluating Fire Indices for Fire Ignition and Spread Rate in the Western United States",
       "authors": "B. Wang, A. P. Williams, D. Entekhabi, G. D. Madakumbura, D. Lettenmaier, J. K. Balch, S. Rahimi, L. Huang, A. Hall",
-      "venue": "Earth s Future",
+      "venue": "Earth's Future",
       "year": 2026,
       "doi": "10.1029/2025ef007652",
       "source": "openalex",
@@ -101,15 +130,17 @@
       "venue": "Water Resources Research",
       "year": 2026,
       "doi": "10.1029/2025wr040312",
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025WR040312",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7140313260"
     },
     {
       "title": "Interferometric synthetic aperture radar (InSAR) phase data assimilation for Bayesian snow water equivalent estimation",
       "authors": "Steven A. Margulis, Maya Hildebrand, Xiaolan Xu, Manuela Girotto, Hans-Peter Marshall, Rashmi Shah, Elias Deeb, Simon Yueh, Dara Entekhabi, Jessica Lundquist",
-      "venue": "EGUsphere",
+      "venue": "The Cryosphere",
       "year": 2026,
-      "doi": "10.5194/egusphere-2026-1594",
+      "doi": "10.5194/tc-20-7315-2026",
+      "pdf": "https://tc.copernicus.org/articles/20/7315/2026/tc-20-7315-2026.pdf",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7160099307"
     },
@@ -119,6 +150,7 @@
       "venue": "Water Resources Research",
       "year": 2026,
       "doi": "10.1029/2024wr039170",
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2024WR039170",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7133494965"
     },
@@ -128,6 +160,7 @@
       "venue": "Water Resources Research",
       "year": 2026,
       "doi": "10.1029/2025wr043166",
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025WR043166",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7168014585"
     },
@@ -174,6 +207,7 @@
       "venue": "Water Resources Research",
       "year": 2026,
       "doi": "10.1029/2025wr042329",
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025WR042329",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7166193556"
     },
@@ -185,26 +219,6 @@
       "doi": "10.1016/j.rse.2026.115787",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7203528459"
-    },
-    {
-      "title": "Supplementary material to \"Carbon Fixation Pathways Drive Grassland Responses to Soil Moisture and Atmospheric Dryness\"",
-      "authors": "M. Reza Alizadeh, Daniel Short Gianotti, Jan Adamowski, Alexandra G. Konings, Dara Entekhabi",
-      "venue": "EGUsphere",
-      "year": 2026,
-      "doi": "10.5194/egusphere-2026-5786-supplement",
-      "pdf": "https://doi.org/10.5194/egusphere-2026-5786-supplement",
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W7223704024"
-    },
-    {
-      "title": "Supplementary material to \"Opposite-sign influences of canopy structural and physiological dynamics on water–carbon biogeography\"",
-      "authors": "Daniel Short Gianotti, Dara Entekhabi",
-      "venue": "EGUsphere",
-      "year": 2026,
-      "doi": "10.5194/egusphere-2026-3250-supplement",
-      "pdf": "https://doi.org/10.5194/egusphere-2026-3250-supplement",
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W7171820633"
     },
     {
       "title": "Vegetation water content mediates decoupling between leaf-out and rainfall onset in the African dry tropics",
@@ -221,18 +235,9 @@
       "venue": "Geophysical Research Letters",
       "year": 2026,
       "doi": "10.1029/2026gl122946",
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL122946",
       "source": "openalex",
       "openalexId": "https://openalex.org/W7172381459"
-    },
-    {
-      "title": "Reply to: Observed warming of cold extremes is not captured with a fixed threshold definition",
-      "authors": "Judah Cohen, Laurie Agel, Mathew Barlow, Dara Entekhabi",
-      "venue": "Communications Earth & Environment",
-      "year": 2025,
-      "doi": "10.1038/s43247-025-02630-5",
-      "pdf": "https://www.nature.com/articles/s43247-025-02630-5.pdf",
-      "source": "openalex",
-      "openalexId": "https://openalex.org/W4414947311"
     }
   ]
 }
